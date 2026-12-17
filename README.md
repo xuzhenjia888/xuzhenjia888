@@ -1,16 +1,19 @@
-## Hi there 👋
+# 你好，我是 zoe 👋
 
-<!--
-**xuzhenjia888/xuzhenjia888** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+养老专业在读学生，预计 2028 年毕业，关注**智慧养老**与**养老产品**方向。
 
-Here are some ideas to get you started:
+## 我在做什么
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🏠 运营抖音账号「厦门房东」，用 AI 做内容、做房源获客，验证本地生活服务打法
+- 🤖 探索 AI 工具在日常工作与创业中的应用（内容生成、自动化运营、数据复盘）
+- 🌱 学习智慧养老行业知识，为毕业后进入养老产品方向做准备
+
+## 兴趣方向
+
+- 智慧养老 / 适老化产品
+- AI 内容运营与增长
+- 本地生活服务数字化
+
+## 联系我
+
+- GitHub: [@xuzhenjia888](https://github.com/xuzhenjia888)
